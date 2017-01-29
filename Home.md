@@ -6,3 +6,7 @@ Click on a link below for more information.
 * [Features](#)
 * [Examples](#)
 * [Contributing](#)
+
+### Roadmap ###
+
+* Merge data with map for plotting
