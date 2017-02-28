@@ -1,5 +1,3 @@
-## Contributing
-
 `usmap` is open to any of the following contributions:
 * New features
 * Augmentation or improvement of existing features
