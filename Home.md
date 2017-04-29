@@ -14,4 +14,7 @@ Click on a link below for more information.
 * Include more map projections
 * Replace data frame names `lat` and `long` with something else since they don't really represent latitude and longitude (for non-Mercator projections)
  * Perhaps 'x' and 'y' should be sufficient
-* Allow specifying whether data values are discrete or continuous, i.e. `plot_usmap(data = ..., value.type = c("continuous", "discrete"))`
+* Allow specifying whether data values are discrete or continuous, i.e. 
+```r
+  plot_usmap(data = df, value.type = c("continuous", "discrete"))`
+```
