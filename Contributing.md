@@ -11,4 +11,4 @@ When contributing code, please use a consistent styling convention. I try to mat
 
 Contributing is open to anyone who is willing so feel free to submit pull requests at any time. I'm excited to see what features can be added to `usmap` to improve its functionality within the `R` ecosystem.
 
-Please [email me](mailto:paolo@dilorenzo.pl?subject=Contributing to usmap) if you have any questions.
+Please [email me](mailto:paolo@dilorenzo.pl?subject=Contributing%20to%20usmap) if you have any questions.
