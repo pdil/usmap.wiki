@@ -17,4 +17,4 @@ devtools::install_github("pdil/usmap")
 
 Make sure you have the `devtools` package installed.
 
-Feel free to [email me](paolo@dilorenzo.pl) if you have any questions about installing `usmap` on your computer. [This blog post](https://csgillespie.wordpress.com/2010/11/06/installing-r-packages/) also does a good job of explaining some details around installing `R` packages.
+Feel free to [email me](mailto:paolo@dilorenzo.pl) if you have any questions about installing `usmap` on your computer. [This blog post](https://csgillespie.wordpress.com/2010/11/06/installing-r-packages/) also does a good job of explaining some details around installing `R` packages.
