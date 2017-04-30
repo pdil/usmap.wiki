@@ -16,7 +16,7 @@ Click on a link below for more information.
   * Perhaps `x` and `y` should be sufficient
 * Allow specifying whether data values are discrete or continuous, i.e. 
 ```r
-  plot_usmap(data = df, value.type = c("continuous", "discrete"))
+  plot_usmap(data = df, ..., value.type = c("continuous", "discrete"))
 ```
-* Standardize function names since `usmap`'s API is intended to be small and lightweight.
-  * For example: `usmap_data`, `usmap_plot`, usmap_join`, etc.
+* Standardize function names since `usmap`'s API is intended to be small, lightweight, and easy to navigate.
+  * For example: `usmap_data`, `usmap_plot`, `usmap_join`, `usmap_fips`, `usmap_fips_info`, etc.
