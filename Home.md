@@ -18,3 +18,5 @@ Click on a link below for more information.
 ```r
   plot_usmap(data = df, value.type = c("continuous", "discrete"))
 ```
+* Standardize function names since `usmap`'s API is intended to be small and lightweight.
+ * For example: `usmap_data`, `usmap_plot`, usmap_join`, etc.
