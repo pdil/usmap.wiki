@@ -21,3 +21,4 @@ Click on a link below for more information.
 * Standardize function names since `usmap`'s API is intended to be small, lightweight, and easy to navigate.
   * For example: `usmap_data`, `usmap_plot`, `usmap_join`, `usmap_fips`, `usmap_fips_info`, etc.
 * Add vectorized version of `fips(...)`
+* Implement specific `usmap` class (or similar name) for greater functionality (extending S3 methods from other packages).
