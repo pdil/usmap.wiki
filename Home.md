@@ -26,3 +26,15 @@ Click on a link below for more information.
 ```r
   us_map(exclude = c("Alaska", "Hawaii"))    # you monster!
 ```
+* Standardized built-in sets of states for inclusion/exclusion.
+  * For example:
+```r
+# Built-in
+new_england <- c("Connecticut", "Maine", "Massachusetts", "New Hampshire", "Rhode Island", "Vermont")
+west_coast <- c("California", "Oregon", "Washington")
+four_corners <- c("Arizona", "Colorado", "New Mexico", "Utah")
+# --------
+
+us_map(include = new_england)
+```
+* Including/excluding states should work for county maps too
