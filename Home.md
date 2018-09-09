@@ -26,8 +26,8 @@ Click on a link below for more information.
 ```r
   us_map(exclude = c("Alaska", "Hawaii"))    # you monster!
 ```
-* Standardized built-in sets of states for inclusion/exclusion.
-  * For example:
+* ~~Standardized built-in sets of states for inclusion/exclusion.~~
+  * ~~For example:~~
 ```r
 # Built-in
 new_england <- c("Connecticut", "Maine", "Massachusetts", "New Hampshire", "Rhode Island", "Vermont")
