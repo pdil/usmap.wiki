@@ -37,4 +37,4 @@ four_corners <- c("Arizona", "Colorado", "New Mexico", "Utah")
 
 us_map(include = new_england)
 ```
-* Including/excluding states should work for county maps too
+* ~~Including/excluding states should work for county maps too~~
