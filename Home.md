@@ -7,7 +7,7 @@ Click on a link below for more information.
 * [Examples](#)
 * [Contributing](https://github.com/pdil/usmap/wiki/Contributing)
 
-### Roadmap ###
+### Ideas ###
 
 * ~~Merge data with map for plotting~~
   * ~~Include vignette with example plots~~
@@ -22,7 +22,7 @@ Click on a link below for more information.
   * For example: `usmap_data`, `usmap_plot`, `usmap_join`, `usmap_fips`, `usmap_fips_info`, etc.
 * ~~Add vectorized version of `fips(…)`~~
 * Implement specific `usmap` class (or similar name) for greater functionality (extending S3 methods from other packages).
-* Add ability to exclude certain states/counties from the map (opposite of `include`).
+* ~~Add ability to exclude certain states/counties from the map (opposite of `include`).~~
 ```r
   us_map(exclude = c("Alaska", "Hawaii"))    # you monster!
 ```
