@@ -5,7 +5,6 @@ Click on a link below for more information.
 * [Installation](https://github.com/pdil/usmap/wiki/Installation)
 * [Features](#)
 * [Examples](#)
-* [Contributing](https://github.com/pdil/usmap/wiki/Contributing)
 
 ### Ideas ###
 
