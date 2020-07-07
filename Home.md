@@ -3,8 +3,7 @@
 Click on a link below for more information.
 
 * [Installation](https://github.com/pdil/usmap/wiki/Installation)
-* [Features](#)
-* [Examples](#)
+* [Release Process](https://github.com/pdil/usmap/wiki/Release)
 
 ### Ideas ###
 
