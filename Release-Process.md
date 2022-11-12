@@ -47,5 +47,6 @@ After the package is accepted and published on CRAN:
 - Add release date of latest version to `NEWS.md`
     - Example `Released Monday, February 31, 2020.`
 - Commit changes with message `Prepare for next release`
+- ⚠️ Note: do NOT commit `CRAN_SUBMISSION` file
 
 
