@@ -49,7 +49,8 @@ These are the steps to follow when releasing a new version of the package to CRA
 #### 9. Post-approval Items
 
 After the package is accepted and published on CRAN:
-- Add git tag named `vx.x.x` where `x.x.x` is the new version
+- `> git tag vx.x.x` where `x.x.x` is the new version
+- `git push --tags`
 - Create GitHub release page for tag with release notes from `NEWS.md`
 - Update `DESCRIPTION` and `NEWS.md` versions to `x.x.x.9999`
 - Add release date of latest version to `NEWS.md`
