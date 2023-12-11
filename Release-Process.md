@@ -1,5 +1,7 @@
 These are the steps to follow when releasing a new version of the package to CRAN:
 
+(these steps also apply to the [usmapdata](https://github.com/pdil/usmapdata) package)
+
 #### 1. Create release branch
 
 - `git checkout -b release/x.x.x` where `x.x.x` is the new version number
@@ -55,5 +57,3 @@ After the package is accepted and published on CRAN:
     - Example `Released Monday, February 31, 2020.`
 - Commit changes with message `Prepare for next release`
 - ⚠️ Note: do NOT commit `CRAN_SUBMISSION` file
-
-
