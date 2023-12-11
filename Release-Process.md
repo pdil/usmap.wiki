@@ -49,7 +49,6 @@ These are the steps to follow when releasing a new version of the package to CRA
 #### 9. Post-approval Items
 
 After the package is accepted and published on CRAN:
-- Merge `release/x.x.x` to `master
 - Add git tag named `vx.x.x` where `x.x.x` is the new version
 - Create GitHub release page for tag with release notes from `NEWS.md`
 - Update `DESCRIPTION` and `NEWS.md` versions to `x.x.x.9999`
@@ -57,3 +56,4 @@ After the package is accepted and published on CRAN:
     - Example `Released Monday, February 31, 2020.`
 - Commit changes with message `Prepare for next release`
 - ⚠️ Note: do NOT commit `CRAN_SUBMISSION` file
+- Merge `release/x.x.x` to `master`
