@@ -2,6 +2,7 @@ These are the steps to follow when releasing a new version of the package to CRA
 
 #### 1. Check reverse dependencies
 
+- `> revdepcheck::revdep_reset()`
 - `> revdepcheck::revdep_check()`
 
 #### 2. Update `cran-comments.md`
