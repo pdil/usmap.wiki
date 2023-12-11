@@ -57,3 +57,4 @@ After the package is accepted and published on CRAN:
     - Example `Released Monday, February 31, 2020.`
 - Commit changes with message `Prepare for next release`
 - Merge `release/x.x.x` to `master`
+- `> usethis::use_github_release()`
