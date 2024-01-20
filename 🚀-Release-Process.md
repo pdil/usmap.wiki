@@ -6,12 +6,17 @@ These are the steps to follow when releasing a new version of the package to CRA
 
 - `git checkout -b release/x.x.x` where `x.x.x` is the new version number
 
-#### 2. Check reverse dependencies
+#### 2. Run other platform checks
+
+- `devtools::check_rhub()`
+- `devtools::check_win_devel()`
+
+#### 3. Check reverse dependencies
 
 - `> revdepcheck::revdep_reset()`
 - `> revdepcheck::revdep_check()`
 
-#### 3. Update `cran-comments.md`
+#### 4. Update `cran-comments.md`
 
 - Update version numbers (ubuntu, R, etc)
 - Update reverse dependencies list
@@ -19,34 +24,34 @@ These are the steps to follow when releasing a new version of the package to CRA
 - Add any important things for CRAN to consider when reviewing the package (if necessary)
 - Add explanations for WARNINGS or NOTES (if necessary)
 
-#### 4. Update `NEWS.md`
+#### 5. Update `NEWS.md`
 
 - Ensure all release notes are included and accurate (with associated GitHub issue linked if applicable)
 - Update version number
 
-#### 5. Update `DESCRIPTION`
+#### 6. Update `DESCRIPTION`
 
 - Update version number
 - Ensure description and metadata is accurate
 
-#### 6. Spellcheck
+#### 7. Spellcheck
 
 - `> devtools::spell_check()`
 - Fix any misspelled words (note some results may be false positives and can be ignored)
 
-#### 7. Commit all changes for release
+#### 8. Commit all changes for release
 
 - Commit message should be `Prepare for x.x.x release`
 - Push branch and open pull request `git push -u origin release/x.x.x`
 - Ensure all GitHub Actions workflows pass
 
-#### 8. Release package
+#### 9. Release package
 
 - `> devtools::release()`
 - Follow all release steps
 - If any issues are encountered make and commit appropriate changes and re-run `devtools::release()`
 
-#### 9. Post-approval Items
+#### 10. Post-approval Items
 
 After the package is accepted and published on CRAN:
 - `> git tag vx.x.x` where `x.x.x` is the new version
