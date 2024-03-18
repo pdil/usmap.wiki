@@ -1,4 +1,40 @@
-These are the steps to follow when releasing a new version of the package to CRAN:
+## Automated Process
+
+This is the automated release process. The steps listed here will also appear in the automatically generated pull request as checklists.
+
+#### 1. Run `release` workflow
+
+- Navigate to the [`release.yaml` workflow](https://github.com/pdil/usmap/actions/workflows/release.yaml)
+- Select `Run workflow`
+- Enter the **version number** for the release in the box (e.g. 0.7.2, 1.2.5, etc.)
+- Wait for pipeline to finish
+
+#### 2. Complete pre-release checklist
+
+The aforementioned workflow will create a pull request with the version changes and some checklists.
+- Complete all the steps in the pre-release checklist and make any changes to the pull request as needed.
+
+#### 3. Submit package to CRAN
+
+- Update `cram-comments.md`
+- Run `devtools::release()
+- Perform CRAN release steps, usually received via the maintainer's email
+- If CRAN requires changes, make the changes on the pull request's branch, add them to the pull request, and resubmit.
+
+#### 4. Complete post-release checklist
+
+In the pull request created for the release, complete all items in the post-release checklist.
+
+#### 5. Merge the Pull Request
+
+If the release goes well and all items are checked off, merge the pull request.
+
+***
+## Manual Steps
+
+⚠️ These steps should only be followed if the automated workflow is not working for some reason.
+
+These are the **manual** steps to follow when releasing a new version of the package to CRAN:
 
 (these steps also apply to the [usmapdata](https://github.com/pdil/usmapdata) package)
 
